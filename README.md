@@ -7,7 +7,16 @@ Supply Chain Analysis
 
 ## 2. Project Idea
 
-This project analyzes a supply chain dataset for skincare company using Power BI. It covers cleaning and modeling the data, defining business questions that matter to decision makers, building DAX measures (KPIs), and presenting the findings in an interactive dashboard.
+supply chain operations of a skincare and beauty products company. The dataset covers 100 SKUs across three product lines (skincare, haircare and cosmetics), sourced from five suppliers, stored across five locations in India, and shipped through three carriers and four transportation modes (road, rail, air and sea).
+
+We cleaned and modeled the data, defined the business questions that matter to supply chain and operations managers, built DAX measures for the main KPIs, and published a five-page interactive dashboard with insights and recommendations. The analysis focuses on:
+
+Supplier performance: delivery reliability, quality scores and defect rates.
+Product performance: revenue, units sold and margin by product type, location and customer group.
+Delivery and transportation: shipping cost, shipping time and carrier comparison.
+Quality and inspection: pass, fail and pending rates, and where failures come from.
+
+The goal is to help decision makers see where the company earns and loses money, which suppliers and transport options to rely on, and where quality and delivery problems come from.
 
 ## 3. Team Members
 
