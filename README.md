@@ -49,25 +49,44 @@ The goal is to help decision makers see where the company earns and loses money,
 
 ## 6. KPIs
 
-The following KPIs were built as DAX measures in the Power BI data model:
+The following KPIs were built as DAX measures in the Power BI data model and are used across the dashboard pages:
 
-| # | KPI |
-|---|---|
-| 1 | Total Revenue |
-| 2 | Total Cost |
-| 3 | Total Profit |
-| 4 | Profit Margin % |
-| 5 | Total Orders |
-| 6 | Manufacturing Cost |
-| 7 | Total Manufacturing Cost |
-| 8 | Total Shipping Cost |
-| 9 | Total Products Sold |
-| 10 | Average Product Price |
-| 11 | Product Revenue |
-| 12 | SKU Revenue Ratio |
-| 13 | Passed Inspections |
-| 14 | Failed Inspections |
-| 15 | Pending Inspections |
+| # | Category | KPI | What it measures |
+|---|---|---|---|
+| 1 | Financial | **Total Revenue** | Total sales value (price × units sold) |
+| 2 | Financial | **Total Cost** | Combined manufacturing, shipping and transportation costs |
+| 3 | Financial | **Total Profit** | Total revenue minus total cost |
+| 4 | Financial | **Profit Margin %** | Profit as a percentage of revenue |
+| 5 | Financial | **Average Revenue / Cost / Profit** | Average revenue, cost and profit per order |
+| 6 | Sales & Products | **Total Orders** | Number of orders (SKU records) |
+| 7 | Sales & Products | **Total Products Sold** | Total units sold |
+| 8 | Sales & Products | **Average Product Price** | Average selling price per product |
+| 9 | Sales & Products | **Product Revenue** | Revenue by product type |
+| 10 | Sales & Products | **SKU Revenue Ratio** | Each SKU's share of total revenue |
+| 11 | Cost | **Manufacturing Cost** | Manufacturing cost per product |
+| 12 | Cost | **Total Manufacturing Cost** | Total manufacturing spend |
+| 13 | Cost | **Total Shipping Cost** | Total shipping spend |
+| 14 | Cost | **Average Shipping Cost** | Average shipping cost per shipment |
+| 15 | Supplier | **Total Suppliers** | Number of active suppliers |
+| 16 | Supplier | **Supplier Score** | Overall supplier score combining delivery and quality |
+| 17 | Supplier | **Supplier Rating** | Rating used to rank suppliers |
+| 18 | Supplier | **Supplier Quality Score** | Quality score for each supplier |
+| 19 | Supplier | **Supplier Delivery Score** | Delivery score for each supplier |
+| 20 | Supplier | **Supplier Defect Rate** | Defect rate per supplier |
+| 21 | Supplier | **Average Supplier Lead Time** | Average supplier lead time in days |
+| 22 | Supplier | **Best Supplier** | Top-ranked supplier by overall score |
+| 23 | Delivery | **Total Shipments** | Shipment volume shown on the delivery page |
+| 24 | Delivery | **Late Shipments** | Number of shipments delivered late |
+| 25 | Delivery | **Late Delivery %** | Share of deliveries that were late |
+| 26 | Delivery | **On-Time Delivery %** | Share of deliveries that were on time |
+| 27 | Delivery | **Lead Time Difference** | Gap between actual and expected lead time |
+| 28 | Quality | **Quality Rate / Quality Rate %** | Share of products meeting quality standards |
+| 29 | Quality | **Defect Rate / Defect Rate %** | Share of products with defects |
+| 30 | Quality | **Passed, Failed and Pending Inspections** | Inspection counts and percentages by result |
+| 31 | Inventory | **Low Stock SKUs** | SKUs with stock below the safe level |
+| 32 | Inventory | **Days of Supply** | How many days current stock will last |
+| 33 | Inventory | **Inventory Turnover** | How quickly stock is sold and replaced |
+| 34 | Inventory | **Total Availability** | Total product availability |
 
 ## 7. Instructor
 
